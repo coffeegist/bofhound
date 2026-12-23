@@ -557,7 +557,6 @@ class ADDS():
             progress_interval = max(1000, acl_count // 100)
 
             with console.status(" [bold] Parsing ACLs (multiprocessing)...", spinner="aesthetic") as status:
-                # Use spawn start method on Windows for safety
                 import multiprocessing
                 mp_context = multiprocessing.get_context('spawn')
 
@@ -596,6 +595,14 @@ class ADDS():
             elapsed_total = time.time() - start_time
             logger.info(f"Parsed {num_parsed_relations:,} ACL relationships in {elapsed_total/60:.1f} minutes")
             logger.info(f"Average rate: {acl_count/elapsed_total:.0f} objects/second")
+
+        gmsa_users = [u for u in self.users if u.RawGMSAMembership]
+        if gmsa_users:
+            gmsa_relations = 0
+            with console.status(" [bold] Parsing GMSA membership...", spinner="aesthetic"):
+                for user in gmsa_users:
+                    gmsa_relations += self.parse_gmsa_membership(user)
+            logger.info(f"Parsed {gmsa_relations:,} ReadGMSAPassword relationships from {len(gmsa_users):,} GMSA(s)")
 
         with console.status(" [bold] Creating default users", spinner="aesthetic"):
             self.write_default_users()
@@ -1331,6 +1338,51 @@ class ADDS():
         entry.Aces = relations
 
         return len(relations)
+
+
+    def parse_gmsa_membership(self, entry: BloodHoundUser):
+        """
+        Parse the msDS-GroupMSAMembership security descriptor to produce
+        ReadGMSAPassword edges.
+        """
+        if not entry.RawGMSAMembership:
+            return 0
+
+        try:
+            value = base64.b64decode(entry.RawGMSAMembership, validate=True)
+            if not value:
+                return 0
+            sd = SecurityDescriptor(BytesIO(value))
+        except Exception as e:
+            logger.warning(
+                "Error parsing msDS-GroupMSAMembership on %s: %s",
+                entry.Properties.get('name', 'UNKNOWN'), e
+            )
+            return 0
+
+        if not sd.dacl:
+            return 0
+
+        count = 0
+        ignoresids = ["S-1-3-0", "S-1-5-18", "S-1-5-10"]
+
+        for ace_object in sd.dacl.aces:
+            if ace_object.ace.AceType not in (0x00, 0x05):
+                continue
+            if ace_object.has_flag(ACE.INHERIT_ONLY_ACE):
+                continue
+            if not ace_object.acedata.mask.has_priv(ACCESS_MASK.ADS_RIGHT_DS_READ_PROP):
+                continue
+            sid = str(ace_object.acedata.sid)
+            if sid in ignoresids:
+                continue
+            entry.Aces.append(self.build_relation(
+                entry, sid, 'ReadGMSAPassword',
+                inherited=ace_object.has_flag(ACE.INHERITED_ACE)
+            ))
+            count += 1
+
+        return count
 
 
     def _is_member_of(self, member: BloodHoundObject, group: BloodHoundGroup):

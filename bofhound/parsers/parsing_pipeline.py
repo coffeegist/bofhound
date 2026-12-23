@@ -6,14 +6,14 @@ from .types import ObjectType, ToolParser
 from .data_sources import DataSource, FileDataSource, FileDataStream
 from . import (
     NetLocalGroupBofParser, NetLoggedOnBofParser, NetSessionBofParser, RegSessionBofParser,
-    LdapSearchBofParser, ParserType, Brc4LdapSentinelParser, LdifParser
+    LdapSearchBofParser, ParserType, Brc4LdapSentinelParser, LdifParser, LdeepParser
 )
 
 # Only these parsers have the standard record/state model that can be combined
 # across independent, complete files. Custom stateful implementations stay serial.
 _PARALLEL_PARSER_TYPES = {
     NetLocalGroupBofParser, NetLoggedOnBofParser, NetSessionBofParser,
-    RegSessionBofParser, LdapSearchBofParser,
+    RegSessionBofParser, LdapSearchBofParser, LdeepParser,
 }
 
 class ParsingResult:
@@ -144,8 +144,8 @@ class ParsingPipeline:
         combined_records = [[] for _ in self.tool_parsers]
         final_parsers = None
         incomplete = False
-        ctx = multiprocessing.get_context('spawn')
-        with ProcessPoolExecutor(max_workers=num_workers, mp_context=ctx) as executor:
+        mp_context = multiprocessing.get_context('spawn')
+        with ProcessPoolExecutor(max_workers=num_workers, mp_context=mp_context) as executor:
             from functools import partial
             from bofhound.parallel import ordered_parallel_map
             results = ordered_parallel_map(
@@ -252,6 +252,8 @@ class ParsingPipelineFactory:
             pipeline.register_parser(Brc4LdapSentinelParser())
         elif parser_type == ParserType.LDIF:
             pipeline.register_parser(LdifParser())
+        elif parser_type == ParserType.LDEEP:
+            pipeline.register_parser(LdeepParser())
         else:
             pipeline.register_parser(LdapSearchBofParser())
 

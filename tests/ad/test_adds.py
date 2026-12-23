@@ -1,3 +1,6 @@
+import base64
+import struct
+
 import pytest
 from bofhound.ad import ADDS
 from bofhound.ad.models import BloodHoundObject, BloodHoundUser, BloodHoundComputer
@@ -281,6 +284,161 @@ def test_ca_host_resolves_from_external_cache_without_exporting_context(tmp_path
     adds.resolve_hosting_computer(ca)
     assert ca.HostingComputer == (current_sid if current_host else prior_sid)
     assert len(adds.computers) == int(current_host)
+
+
+def gmsa_descriptor(*aces):
+    """Build membership descriptors with explicit ACE type, flags and access mask."""
+    from impacket.ldap.ldaptypes import LDAP_SID
+
+    sid = LDAP_SID()
+    sid.fromCanonical('S-1-5-21-111-222-333-1001')
+    entries = []
+    for ace_type, flags, mask in aces:
+        body = struct.pack('<I', mask)
+        if ace_type == 5:
+            body += struct.pack('<I', 0)
+        body += sid.getData()
+        entries.append(struct.pack('<BBH', ace_type, flags, 4 + len(body)) + body)
+    acl = b''.join(entries)
+    acl = struct.pack('<BBHHH', 4, 0, 8 + len(acl), len(entries), 0) + acl
+    return base64.b64encode(struct.pack('<BBHIIII', 1, 0, 0x8004, 0, 0, 0, 20) + acl).decode()
+
+
+@pytest.mark.parametrize('ace_type,flags,mask,expected', [
+    (0, 0, 0x10, True),       # Read property
+    (5, 0, 0x10, True),       # Unrestricted object ACE
+    (0, 0, 0xF01FF, True),    # Mapped GenericAll
+    (0, 0, 0x20094, True),    # Mapped GenericRead
+    (0, 0, 0, False),
+    (0, 0, 0x20, False),      # Write property
+    (0, 0, 0x20000, False),   # Read security descriptor
+    (0, 8, 0x10, False),      # Inherit only
+    (5, 8, 0x10, False),
+    (0, 16, 0x10, True),      # Inherited read property
+    (1, 0, 0x10, False),      # Deny ACE never grants access
+])
+def test_gmsa_membership_respects_permissions(raw_user, ace_type, flags, mask, expected):
+    raw_user['msds-groupmsamembership'] = gmsa_descriptor((ace_type, flags, mask))
+    adds = ADDS()
+    adds.import_objects([raw_user])
+    user = adds.users[0]
+
+    assert adds.parse_gmsa_membership(user) == int(expected)
+    edges = [ace for ace in user.Aces if ace['RightName'] == 'ReadGMSAPassword']
+    assert len(edges) == int(expected)
+    if expected:
+        assert edges[0]['IsInherited'] == bool(flags & 16)
+
+
+@pytest.mark.parametrize('descriptor', [
+    'not base64!', base64.b64encode(b'truncated').decode(),
+    base64.b64encode(struct.pack('<BBHIIII', 1, 0, 0x8000, 0, 0, 0, 0)).decode(),
+    gmsa_descriptor(),
+])
+def test_gmsa_membership_handles_invalid_or_empty_descriptors(raw_user, descriptor):
+    raw_user['msds-groupmsamembership'] = descriptor
+    adds = ADDS()
+    adds.import_objects([raw_user])
+    user = adds.users[0]
+    assert adds.parse_gmsa_membership(user) == 0
+    assert user.Aces == []
+
+
+@pytest.mark.parametrize('num_workers', [1, 2])
+def test_gmsa_membership_reaches_export_and_survives_cache(raw_user, tmp_path, num_workers):
+    from bofhound.cache import ObjectCache
+    from bofhound.ad.helpers import PropertiesLevel
+
+    raw_user['msds-groupmsamembership'] = gmsa_descriptor((0, 0, 0x10))
+    with ObjectCache(str(tmp_path / 'cache.db')) as cache:
+        objects = cache.merge_ldap_objects([raw_user])
+        for obj in objects:
+            cache.store_object(obj)
+        cache.commit()
+    with ObjectCache(str(tmp_path / 'cache.db')) as cache:
+        objects = cache.merge_ldap_objects([])
+
+    adds = ADDS()
+    other_user = dict(raw_user,
+                      objectsid='S-1-5-21-3539700351-1165401899-3544196954-1002',
+                      distinguishedname='CN=Other,CN=Users,DC=test,DC=lab',
+                      samaccountname='Other')
+    adds.import_objects(objects + [other_user])
+    adds.process(num_workers=num_workers)
+    exported = adds.users[0].to_json(PropertiesLevel.Standard)
+    assert any(ace['RightName'] == 'ReadGMSAPassword' for ace in exported['Aces'])
+
+
+def test_parse_gmsa_membership():
+    """ReadGMSAPassword edges are derived from msDS-GroupMSAMembership SD."""
+    # SD with two ACCESS_ALLOWED_ACEs granting access to two SIDs
+    gmsa_sd = 'AQAEgAAAAAAAAAAAAAAAABQAAAACAFAAAgAAAAAAJAD/AQ8AAQUAAAAAAAUVAAAAf4r70iufdkVaJ0DT0gQAAAAAJAD/AQ8AAQUAAAAAAAUVAAAAf4r70iufdkVaJ0DTLhYAAA=='
+    gmsa_user = {
+        'objectsid': 'S-1-5-21-3539700351-1165401899-3544196954-9999',
+        'samaccounttype': '805306368',
+        'samaccountname': 'gmsa_svc$',
+        'distinguishedname': 'CN=gmsa_svc,CN=Managed Service Accounts,DC=test,DC=lab',
+        'msds-groupmsamembership': gmsa_sd,
+    }
+    adds = ADDS()
+    adds.import_objects([gmsa_user])
+
+    user = adds.users[0]
+    assert user.RawGMSAMembership == gmsa_sd
+
+    adds.parse_gmsa_membership(user)
+
+    gmsa_aces = [a for a in user.Aces if a['RightName'] == 'ReadGMSAPassword']
+    assert len(gmsa_aces) == 2
+    sids = {a['PrincipalSID'] for a in gmsa_aces}
+    assert 'S-1-5-21-3539700351-1165401899-3544196954-1234' in sids
+    assert 'S-1-5-21-3539700351-1165401899-3544196954-5678' in sids
+    for ace in gmsa_aces:
+        assert ace['IsInherited'] is False
+
+
+def test_parse_gmsa_membership_skips_system_sids():
+    """GMSA parsing ignores Creator Owner, Local System, Self."""
+    import struct, base64
+
+    def _build_sd_with_sid(sid_sub_authorities):
+        sid_bytes = struct.pack('<BB', 1, len(sid_sub_authorities))
+        sid_bytes += struct.pack('>6B', 0, 0, 0, 0, 0, 5)
+        for sa in sid_sub_authorities:
+            sid_bytes += struct.pack('<I', sa)
+
+        ace_size = 4 + 4 + len(sid_bytes)
+        ace = struct.pack('<BBH', 0x00, 0x00, ace_size)
+        ace += struct.pack('<I', 0x000F01FF)
+        ace += sid_bytes
+
+        dacl_size = 8 + len(ace)
+        dacl = struct.pack('<BBHHH', 0x02, 0x00, dacl_size, 1, 0x0000)
+        dacl += ace
+
+        sd = struct.pack('<BBH', 1, 0, 0x8004)
+        sd += struct.pack('<IIII', 0, 0, 0, 20)
+        sd += dacl
+        return base64.b64encode(sd).decode()
+
+    # S-1-5-18 (Local System)
+    system_sd = _build_sd_with_sid([18])
+
+    gmsa_user = {
+        'objectsid': 'S-1-5-21-3539700351-1165401899-3544196954-9999',
+        'samaccounttype': '805306368',
+        'samaccountname': 'gmsa_svc$',
+        'distinguishedname': 'CN=gmsa_svc,CN=Managed Service Accounts,DC=test,DC=lab',
+        'msds-groupmsamembership': system_sd,
+    }
+    adds = ADDS()
+    adds.import_objects([gmsa_user])
+
+    user = adds.users[0]
+    adds.parse_gmsa_membership(user)
+
+    gmsa_aces = [a for a in user.Aces if a['RightName'] == 'ReadGMSAPassword']
+    assert len(gmsa_aces) == 0
 
 
 @pytest.mark.parametrize('size', [64, 128])

@@ -37,6 +37,7 @@ class BloodHoundUser(BloodHoundObject):
         self.HasSIDHistory = []
         self.IsACLProtected = False
         self.MemberOfDNs = []
+        self.RawGMSAMembership = None
 
         if isinstance(object, dict):
             self.PrimaryGroupSid = self.get_primary_membership(object) # Returns none if not exist
@@ -123,6 +124,9 @@ class BloodHoundUser(BloodHoundObject):
 
             if 'ntsecuritydescriptor' in object.keys():
                 self.RawAces = object['ntsecuritydescriptor']
+
+            if 'msds-groupmsamembership' in object.keys():
+                self.RawGMSAMembership = object['msds-groupmsamembership']
 
             if 'memberof' in object.keys():
                 self.MemberOfDNs = [f'CN={dn.upper()}' for dn in object.get('memberof').split(', CN=')]

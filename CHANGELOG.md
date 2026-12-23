@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 ### Added
+- Parse [ldeep](https://github.com/franc-pentest/ldeep) JSON output with `--parser ldeep`, including the configuration and schema dumps of `ldeep ldap ... all` and security descriptors collected with `--security_desc`.
+- Export ReadGMSAPassword relationships from collected gMSA membership security descriptors.
 - Display the installed package version with `--version` / `-V` and in the startup banner.
 ### Changed
 - Refresh the README with current parsers, CLI options, cache behavior, and development instructions.
