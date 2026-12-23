@@ -1,0 +1,5694 @@
+[{
+  "creationTime": "2022-01-29T21:49:05.992651+00:00",
+  "dSASignature": "\u0001",
+  "dSCorePropagationData": [
+    "1601-01-01T00:00:00+00:00"
+  ],
+  "dc": "windomain",
+  "distinguishedName": "DC=windomain,DC=local",
+  "dn": "DC=windomain,DC=local",
+  "fSMORoleOwner": "CN=NTDS Settings,CN=DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=windomain,DC=local",
+  "forceLogoff": -9223372036854775808,
+  "gPLink": "[LDAP://CN={31B2F340-016D-11D2-945F-00C04FB984F9},CN=Policies,CN=System,DC=windomain,DC=local;0]",
+  "instanceType": 5,
+  "isCriticalSystemObject": true,
+  "lockOutObservationWindow": -18000000000,
+  "lockoutDuration": -18000000000,
+  "lockoutThreshold": 0,
+  "masteredBy": [
+    "CN=NTDS Settings,CN=DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=windomain,DC=local"
+  ],
+  "maxPwdAge": -36288000000000,
+  "minPwdAge": -864000000000,
+  "minPwdLength": 7,
+  "modifiedCount": 1,
+  "modifiedCountAtLastProm": 0,
+  "ms-DS-MachineAccountQuota": 10,
+  "msDS-AllUsersTrustQuota": 1000,
+  "msDS-Behavior-Version": 7,
+  "msDS-ExpirePasswordsOnSmartCardOnlyAccounts": true,
+  "msDS-IsDomainFor": [
+    "CN=NTDS Settings,CN=DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=windomain,DC=local"
+  ],
+  "msDS-NcType": 0,
+  "msDS-PerUserTrustQuota": 1,
+  "msDS-PerUserTrustTombstonesQuota": 10,
+  "msDs-masteredBy": [
+    "CN=NTDS Settings,CN=DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=windomain,DC=local"
+  ],
+  "nTMixedDomain": 0,
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "Raw Access Required": 2,
+          "Raw Flags": 0,
+          "Raw Type": 1,
+          "SID": "S-1-1-0",
+          "Size": 20,
+          "Type": "Access Denied"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3e0f7e18-2c7a-4c10-ba82-4d926db99a3e}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-522",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6aa-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-498",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6ad-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-516",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 2,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-526",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 2,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-527",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-3-0",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ea1b7b93-5e48-46d5-bc6c-4df4fda78a35}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{89e95b76-444d-4c62-991a-0facbeda640c}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-544",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6aa-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-544",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6ab-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-544",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6ac-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-544",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6ad-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-544",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6ae-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-544",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{e2a36dc9-ae17-47c3-b58b-be34c55ba633}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-557",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{c7407360-20bf-11d0-a768-00aa006e0529}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b8119fd0-04f6-4762-ab7a-4986c76b3f9a}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 10,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 10,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 10,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{05c74c5e-4deb-43b4-bd9f-86664c2a7fd5}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{89e95b76-444d-4c62-991a-0facbeda640c}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ccc2dc7d-a6ad-4a7a-8846-c04e3cc53501}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{280f369c-67c7-438e-ae98-1d46f3c6f541}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6aa-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6ab-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6ac-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{1131f6ae-9c07-11d1-f79f-00c04fc2dcd2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b8119fd0-04f6-4762-ab7a-4986c76b3f9a}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3f78c3e5-f79a-46bd-a0b8-9d18116ddc79}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 3,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 10,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 917949,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 2,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131088,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-554",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 4,
+          "Raw Flags": 2,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-554",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983485,
+          "Raw Flags": 2,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-1-0",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-9",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 54,
+      "Revision": 4,
+      "Size": 2436
+    },
+    "Group SID": "S-1-5-32-544",
+    "Owner SID": "S-1-5-32-544",
+    "Raw Type": 33796,
+    "Revision": 1
+  },
+  "name": "windomain",
+  "nextRid": 1001,
+  "objectCategory": "CN=Domain-DNS,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "domain",
+    "domainDNS"
+  ],
+  "objectGUID": "{92150831-2e80-4af7-85ff-c6724059f503}",
+  "objectSid": "S-1-5-21-3674311734-1768984491-1162443153",
+  "otherWellKnownObjects": [
+    "B:32:683A24E2E8164BD3AF86AC3C2CF3F981:CN=Keys,DC=windomain,DC=local",
+    "B:32:1EB93889E40C45DF9F0C64D23BBB6237:CN=Managed Service Accounts,DC=windomain,DC=local"
+  ],
+  "pwdHistoryLength": 24,
+  "pwdProperties": "Unknown",
+  "rIDManagerReference": "CN=RID Manager$,CN=System,DC=windomain,DC=local",
+  "serverState": 1,
+  "subRefs": [
+    "DC=ForestDnsZones,DC=windomain,DC=local",
+    "DC=DomainDnsZones,DC=windomain,DC=local",
+    "CN=Configuration,DC=windomain,DC=local"
+  ],
+  "systemFlags": -1946157056,
+  "uASCompat": 1,
+  "uSNChanged": 18320,
+  "uSNCreated": 4099,
+  "wellKnownObjects": [
+    "B:32:6227F0AF1FC2410D8E3BB10615BB5B0F:CN=NTDS Quotas,DC=windomain,DC=local",
+    "B:32:F4BE92A4C777485E878E9421D53087DB:CN=Microsoft,CN=Program Data,DC=windomain,DC=local",
+    "B:32:09460C08AE1E4A4EA0F64AEE7DAA1E5A:CN=Program Data,DC=windomain,DC=local",
+    "B:32:22B70C67D56E4EFB91E9300FCA3DC1AA:CN=ForeignSecurityPrincipals,DC=windomain,DC=local",
+    "B:32:18E2EA80684F11D2B9AA00C04F79F805:CN=Deleted Objects,DC=windomain,DC=local",
+    "B:32:2FBAC1870ADE11D297C400C04FD8D5CD:CN=Infrastructure,DC=windomain,DC=local",
+    "B:32:AB8153B7768811D1ADED00C04FD8D5CD:CN=LostAndFound,DC=windomain,DC=local",
+    "B:32:AB1D30F3768811D1ADED00C04FD8D5CD:CN=System,DC=windomain,DC=local",
+    "B:32:A361B2FFFFD211D1AA4B00C04FD7D83A:OU=Domain Controllers,DC=windomain,DC=local",
+    "B:32:AA312825768811D1ADED00C04FD8D5CD:CN=Computers,DC=windomain,DC=local",
+    "B:32:A9D1CA15768811D1ADED00C04FD8D5CD:CN=Users,DC=windomain,DC=local"
+  ],
+  "whenChanged": "2022-02-04T03:37:56+00:00",
+  "whenCreated": "2022-01-12T01:16:55+00:00"
+},
+{
+  "cn": "Users",
+  "dSCorePropagationData": [
+    "2022-01-12T01:25:05+00:00",
+    "2022-01-12T01:17:59+00:00",
+    "1601-01-01T00:04:16+00:00"
+  ],
+  "description": "Default container for upgraded user accounts",
+  "distinguishedName": "CN=Users,DC=windomain,DC=local",
+  "dn": "CN=Users,DC=windomain,DC=local",
+  "instanceType": 4,
+  "isCriticalSystemObject": true,
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 917951,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-548",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-548",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967aa8-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-550",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-548",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-526",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-527",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-3-0",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ea1b7b93-5e48-46d5-bc6c-4df4fda78a35}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3f78c3e5-f79a-46bd-a0b8-9d18116ddc79}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 19,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 4,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-554",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983485,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 33,
+      "Revision": 4,
+      "Size": 1604
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Raw Type": 35844,
+    "Revision": 1
+  },
+  "name": "Users",
+  "objectCategory": "CN=Container,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "container"
+  ],
+  "objectGUID": "{d9cf20ea-8f9d-4a46-9b02-0865c2468896}",
+  "showInAdvancedViewOnly": false,
+  "systemFlags": -1946157056,
+  "uSNChanged": 5888,
+  "uSNCreated": 5888,
+  "whenChanged": "2022-01-12T01:17:02+00:00",
+  "whenCreated": "2022-01-12T01:17:02+00:00"
+},
+{
+  "cn": "{31B2F340-016D-11D2-945F-00C04FB984F9}",
+  "dSCorePropagationData": [
+    "2022-01-12T01:17:59+00:00",
+    "1601-01-01T00:00:00+00:00"
+  ],
+  "displayName": "Default Domain Policy",
+  "distinguishedName": "CN={31B2F340-016D-11D2-945F-00C04FB984F9},CN=Policies,CN=System,DC=windomain,DC=local",
+  "dn": "CN={31B2F340-016D-11D2-945F-00C04FB984F9},CN=Policies,CN=System,DC=windomain,DC=local",
+  "flags": 0,
+  "gPCFileSysPath": "\\\\windomain.local\\sysvol\\windomain.local\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}",
+  "gPCFunctionalityVersion": 2,
+  "gPCMachineExtensionNames": "[{827D319E-6EAC-11D2-A4EA-00C04F79F83A}{803E14A0-B4FB-11D0-A0D0-00A0C90F574B}]",
+  "instanceType": 4,
+  "isCriticalSystemObject": true,
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "Raw Access Required": 917693,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983295,
+          "Raw Flags": 10,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 917693,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983295,
+          "Raw Flags": 10,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 917693,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983295,
+          "Raw Flags": 10,
+          "Raw Type": 0,
+          "SID": "S-1-3-0",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983295,
+          "Raw Flags": 2,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 2,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "GUID": "{edacfd8f-ffb3-11d1-b41d-00a0c968f939}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 2,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 2,
+          "Raw Type": 0,
+          "SID": "S-1-5-9",
+          "Size": 20,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 10,
+      "Revision": 4,
+      "Size": 308
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Raw Type": 39940,
+    "Revision": 1
+  },
+  "name": "{31B2F340-016D-11D2-945F-00C04FB984F9}",
+  "objectCategory": "CN=Group-Policy-Container,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "container",
+    "groupPolicyContainer"
+  ],
+  "objectGUID": "{82dcabb0-966d-4b60-be39-a79ce8aee0ab}",
+  "showInAdvancedViewOnly": true,
+  "systemFlags": -1946157056,
+  "uSNChanged": 18319,
+  "uSNCreated": 5900,
+  "versionNumber": 15,
+  "whenChanged": "2022-02-04T03:37:46+00:00",
+  "whenCreated": "2022-01-12T01:17:02+00:00"
+},
+{
+  "accountExpires": "1601-01-01T00:00:00+00:00",
+  "adminCount": 1,
+  "badPasswordTime": "1601-01-01T00:00:00+00:00",
+  "badPwdCount": 0,
+  "cn": "Administrator",
+  "codePage": 0,
+  "countryCode": 0,
+  "dSCorePropagationData": [
+    "2022-01-12T01:33:09+00:00",
+    "2022-01-12T01:33:09+00:00",
+    "2022-01-12T01:17:59+00:00",
+    "1601-01-01T18:12:16+00:00"
+  ],
+  "description": "Built-in account for administering the computer/domain",
+  "distinguishedName": "CN=Administrator,CN=Users,DC=windomain,DC=local",
+  "dn": "CN=Administrator,CN=Users,DC=windomain,DC=local",
+  "instanceType": 4,
+  "isCriticalSystemObject": true,
+  "lastLogoff": "1601-01-01T00:00:00+00:00",
+  "lastLogon": "2022-03-25T17:36:08.079863+00:00",
+  "lastLogonTimestamp": "2022-03-25T17:36:08.079863+00:00",
+  "logonCount": 6,
+  "logonHours": "?????????????????????",
+  "memberOf": [
+    "CN=Group Policy Creator Owners,CN=Users,DC=windomain,DC=local",
+    "CN=Domain Admins,CN=Users,DC=windomain,DC=local",
+    "CN=Enterprise Admins,CN=Users,DC=windomain,DC=local",
+    "CN=Schema Admins,CN=Users,DC=windomain,DC=local",
+    "CN=Administrators,CN=Builtin,DC=windomain,DC=local"
+  ],
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967a7f-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-517",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{46a9b11d-60ae-405a-b7e8-ff8a58d456d2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-560",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{6db69a1c-9422-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-561",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5805bc62-bdc9-4428-a5e2-856a0f4c185e}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-561",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-1-0",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 2,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 917951,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 917951,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983487,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 24,
+      "Revision": 4,
+      "Size": 1140
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Raw Type": 39940,
+    "Revision": 1
+  },
+  "name": "Administrator",
+  "objectCategory": "CN=Person,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "person",
+    "organizationalPerson",
+    "user"
+  ],
+  "objectGUID": "{f33c6300-ac3a-4299-bb7e-1b7390ab72fe}",
+  "objectSid": "S-1-5-21-3674311734-1768984491-1162443153-500",
+  "primaryGroupID": 513,
+  "pwdLastSet": "2022-03-25T17:35:43.628769+00:00",
+  "sAMAccountName": "Administrator",
+  "sAMAccountType": "SAM_NORMAL_USER_ACCOUNT",
+  "uSNChanged": 21915,
+  "uSNCreated": 8196,
+  "userAccountControl": "NORMAL_ACCOUNT",
+  "whenChanged": "2022-03-25T17:36:08+00:00",
+  "whenCreated": "2022-01-12T01:17:02+00:00"
+},
+{
+  "adminCount": 1,
+  "cn": "Administrators",
+  "dSCorePropagationData": [
+    "2022-01-12T01:33:09+00:00",
+    "2022-01-12T01:17:59+00:00",
+    "1601-01-01T00:04:16+00:00"
+  ],
+  "description": "Administrators have complete and unrestricted access to the computer/domain",
+  "distinguishedName": "CN=Administrators,CN=Builtin,DC=windomain,DC=local",
+  "dn": "CN=Administrators,CN=Builtin,DC=windomain,DC=local",
+  "groupType": "SYSTEM_GROUP | DOMAIN_LOCAL_GROUP | SECURITY_ENABLED",
+  "instanceType": 4,
+  "isCriticalSystemObject": true,
+  "member": [
+    "CN=Domain Admins,CN=Users,DC=windomain,DC=local",
+    "CN=Enterprise Admins,CN=Users,DC=windomain,DC=local",
+    "CN=vagrant,CN=Users,DC=windomain,DC=local",
+    "CN=Administrator,CN=Users,DC=windomain,DC=local"
+  ],
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967a7f-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-517",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{46a9b11d-60ae-405a-b7e8-ff8a58d456d2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-560",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{6db69a1c-9422-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-561",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5805bc62-bdc9-4428-a5e2-856a0f4c185e}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-561",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-1-0",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 2,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 917951,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 917951,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983487,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 24,
+      "Revision": 4,
+      "Size": 1140
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Raw Type": 39940,
+    "Revision": 1
+  },
+  "name": "Administrators",
+  "objectCategory": "CN=Group,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "group"
+  ],
+  "objectGUID": "{7223aae7-ac5f-4659-b856-2b9daa081768}",
+  "objectSid": "S-1-5-32-544",
+  "sAMAccountName": "Administrators",
+  "sAMAccountType": "SAM_ALIAS_OBJECT",
+  "systemFlags": -1946157056,
+  "uSNChanged": 14192,
+  "uSNCreated": 8201,
+  "whenChanged": "2022-01-12T01:33:09+00:00",
+  "whenCreated": "2022-01-12T01:17:02+00:00"
+},
+{
+  "accountExpires": "9999-12-31T23:59:59.999999+00:00",
+  "badPasswordTime": "2022-03-24T16:45:49.179838+00:00",
+  "badPwdCount": 0,
+  "cn": "DC",
+  "codePage": 0,
+  "countryCode": 0,
+  "dNSHostName": "dc.windomain.local",
+  "dSCorePropagationData": [
+    "2022-01-12T01:17:59+00:00",
+    "1601-01-01T00:00:01+00:00"
+  ],
+  "distinguishedName": "CN=DC,OU=Domain Controllers,DC=windomain,DC=local",
+  "dn": "CN=DC,OU=Domain Controllers,DC=windomain,DC=local",
+  "instanceType": 4,
+  "isCriticalSystemObject": true,
+  "lastLogoff": "1601-01-01T00:00:00+00:00",
+  "lastLogon": "2022-04-01T19:32:26.088951+00:00",
+  "lastLogonTimestamp": "2022-03-28T12:14:01.113907+00:00",
+  "localPolicyFlags": 0,
+  "logonCount": 4935,
+  "msDFSR-ComputerReferenceBL": [
+    "CN=DC,CN=Topology,CN=Domain System Volume,CN=DFSR-GlobalSettings,CN=System,DC=windomain,DC=local"
+  ],
+  "msDS-GenerationId": "?f?%u???",
+  "msDS-SupportedEncryptionTypes": "RC4-HMAC | AES128-CTS-HMAC-SHA1-96 | AES256-CTS-HMAC-SHA1-96",
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 72,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967950-0de6-11d0-a285-00aa003049e2}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 72,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967953-0de6-11d0-a285-00aa003049e2}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 72,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3e0abfd0-126a-11d0-a060-00aa006c33ed}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 72,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{72e39547-7b18-11d1-adef-00c04fd8d5cd}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{f3a64788-5306-11d1-a9c5-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967a7f-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-517",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967aa8-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-550",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{46a9b11d-60ae-405a-b7e8-ff8a58d456d2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-560",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-1-0",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{72e39547-7b18-11d1-adef-00c04fd8d5cd}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{f3a64788-5306-11d1-a9c5-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{77b5b886-944a-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 197076,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-10",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-526",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-527",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 16,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-3-0",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ea1b7b93-5e48-46d5-bc6c-4df4fda78a35}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3f78c3e5-f79a-46bd-a0b8-9d18116ddc79}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 19,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 4,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-554",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983485,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 46,
+      "Revision": 4,
+      "Size": 2300
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Raw Type": 35844,
+    "Revision": 1
+  },
+  "name": "DC",
+  "objectCategory": "CN=Computer,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "person",
+    "organizationalPerson",
+    "user",
+    "computer"
+  ],
+  "objectGUID": "{277b5958-eadc-4cdf-a1ea-b0bc57ad8ffb}",
+  "objectSid": "S-1-5-21-3674311734-1768984491-1162443153-1001",
+  "operatingSystem": "Windows Server 2016 Standard Evaluation",
+  "operatingSystemVersion": "10.0 (14393)",
+  "primaryGroupID": 516,
+  "pwdLastSet": "2022-03-24T16:45:49.195507+00:00",
+  "rIDSetReferences": [
+    "CN=RID Set,CN=DC,OU=Domain Controllers,DC=windomain,DC=local"
+  ],
+  "sAMAccountName": "DC$",
+  "sAMAccountType": "SAM_MACHINE_ACCOUNT",
+  "serverReferenceBL": [
+    "CN=DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=windomain,DC=local"
+  ],
+  "servicePrincipalName": [
+    "Dfsr-12F9A27C-BF97-4787-9364-D31B6C55EB04/dc.windomain.local",
+    "ldap/dc.windomain.local/ForestDnsZones.windomain.local",
+    "ldap/dc.windomain.local/DomainDnsZones.windomain.local",
+    "TERMSRV/DC",
+    "TERMSRV/dc.windomain.local",
+    "DNS/dc.windomain.local",
+    "GC/dc.windomain.local/windomain.local",
+    "RestrictedKrbHost/dc.windomain.local",
+    "RestrictedKrbHost/DC",
+    "RPC/2ef1ccb1-4c3f-47c1-858c-99c2dedf4a89._msdcs.windomain.local",
+    "HOST/DC/WINDOMAIN",
+    "HOST/dc.windomain.local/WINDOMAIN",
+    "HOST/DC",
+    "HOST/dc.windomain.local",
+    "HOST/dc.windomain.local/windomain.local",
+    "E3514235-4B06-11D1-AB04-00C04FC2DCD2/2ef1ccb1-4c3f-47c1-858c-99c2dedf4a89/windomain.local",
+    "ldap/DC/WINDOMAIN",
+    "ldap/2ef1ccb1-4c3f-47c1-858c-99c2dedf4a89._msdcs.windomain.local",
+    "ldap/dc.windomain.local/WINDOMAIN",
+    "ldap/DC",
+    "ldap/dc.windomain.local",
+    "ldap/dc.windomain.local/windomain.local"
+  ],
+  "uSNChanged": 21967,
+  "uSNCreated": 12293,
+  "userAccountControl": "SERVER_TRUST_ACCOUNT | TRUSTED_FOR_DELEGATION",
+  "whenChanged": "2022-03-28T12:14:01+00:00",
+  "whenCreated": "2022-01-12T01:17:59+00:00"
+},
+{
+  "adminCount": 1,
+  "cn": "Domain Admins",
+  "dSCorePropagationData": [
+    "2022-01-12T01:33:09+00:00",
+    "2022-01-12T01:17:59+00:00",
+    "1601-01-01T00:04:16+00:00"
+  ],
+  "description": "Designated administrators of the domain",
+  "distinguishedName": "CN=Domain Admins,CN=Users,DC=windomain,DC=local",
+  "dn": "CN=Domain Admins,CN=Users,DC=windomain,DC=local",
+  "groupType": "GLOBAL_GROUP | SECURITY_ENABLED",
+  "instanceType": 4,
+  "isCriticalSystemObject": true,
+  "member": [
+    "CN=vagrant,CN=Users,DC=windomain,DC=local",
+    "CN=Administrator,CN=Users,DC=windomain,DC=local"
+  ],
+  "memberOf": [
+    "CN=Denied RODC Password Replication Group,CN=Users,DC=windomain,DC=local",
+    "CN=Administrators,CN=Builtin,DC=windomain,DC=local"
+  ],
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967a7f-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-517",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{46a9b11d-60ae-405a-b7e8-ff8a58d456d2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-560",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{6db69a1c-9422-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-561",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5805bc62-bdc9-4428-a5e2-856a0f4c185e}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-561",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-1-0",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 2,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 917951,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 917951,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983487,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 24,
+      "Revision": 4,
+      "Size": 1140
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Raw Type": 39940,
+    "Revision": 1
+  },
+  "name": "Domain Admins",
+  "objectCategory": "CN=Group,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "group"
+  ],
+  "objectGUID": "{e10c4e2e-c296-419a-9abe-1da5fb22d0a6}",
+  "objectSid": "S-1-5-21-3674311734-1768984491-1162443153-512",
+  "sAMAccountName": "Domain Admins",
+  "sAMAccountType": "SAM_GROUP_OBJECT",
+  "uSNChanged": 18303,
+  "uSNCreated": 12345,
+  "whenChanged": "2022-02-04T03:36:17+00:00",
+  "whenCreated": "2022-01-12T01:17:59+00:00"
+},
+{
+  "cn": "Domain Users",
+  "dSCorePropagationData": [
+    "2022-01-12T01:17:59+00:00",
+    "1601-01-01T00:00:01+00:00"
+  ],
+  "description": "All domain users",
+  "distinguishedName": "CN=Domain Users,CN=Users,DC=windomain,DC=local",
+  "dn": "CN=Domain Users,CN=Users,DC=windomain,DC=local",
+  "groupType": "GLOBAL_GROUP | SECURITY_ENABLED",
+  "instanceType": 4,
+  "isCriticalSystemObject": true,
+  "memberOf": [
+    "CN=Users,CN=Builtin,DC=windomain,DC=local"
+  ],
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "GUID": "{46a9b11d-60ae-405a-b7e8-ff8a58d456d2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-560",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a55-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-548",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-10",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-526",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-527",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-3-0",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ea1b7b93-5e48-46d5-bc6c-4df4fda78a35}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 18,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3f78c3e5-f79a-46bd-a0b8-9d18116ddc79}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 19,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 4,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-554",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983485,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 33,
+      "Revision": 4,
+      "Size": 1556
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Raw Type": 35844,
+    "Revision": 1
+  },
+  "name": "Domain Users",
+  "objectCategory": "CN=Group,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "group"
+  ],
+  "objectGUID": "{63016bd0-5ba0-4fb2-86ec-5a7a3754ab4e}",
+  "objectSid": "S-1-5-21-3674311734-1768984491-1162443153-513",
+  "sAMAccountName": "Domain Users",
+  "sAMAccountType": "SAM_GROUP_OBJECT",
+  "uSNChanged": 12350,
+  "uSNCreated": 12348,
+  "whenChanged": "2022-01-12T01:17:59+00:00",
+  "whenCreated": "2022-01-12T01:17:59+00:00"
+},
+{
+  "dSCorePropagationData": [
+    "2022-03-25T17:40:20+00:00",
+    "2022-01-12T01:25:05+00:00",
+    "1601-01-01T00:00:00+00:00"
+  ],
+  "distinguishedName": "OU=Workstations,DC=windomain,DC=local",
+  "dn": "OU=Workstations,DC=windomain,DC=local",
+  "gPLink": "[LDAP://cn={0AB12C8F-3E11-4848-94F2-6F0C0627E7D2},cn=policies,cn=system,DC=windomain,DC=local;0][LDAP://cn={449257A4-998C-4F63-A8F0-07538C616423},cn=policies,cn=system,DC=windomain,DC=local;2][LDAP://cn={7C6B1885-CF91-49BD-B8C1-2C773DA7E7FF},cn=policies,cn=system,DC=windomain,DC=local;2][LDAP://cn={F351F090-AF97-4A37-86C9-C1918B315BDD},cn=policies,cn=system,DC=windomain,DC=local;2][LDAP://cn={631EAC38-A1B3-4A43-8D5E-1C83350663CA},cn=policies,cn=system,DC=windomain,DC=local;2][LDAP://cn={CB2421E7-D120-4150-9329-BEEC836227E3},cn=policies,cn=system,DC=windomain,DC=local;2][LDAP://cn={C20B0702-5228-4A93-8C8C-32B57720043E},cn=policies,cn=system,DC=windomain,DC=local;2][LDAP://cn={D952A5B6-1DC1-4A73-B529-348C62E5F6DE},cn=policies,cn=system,DC=windomain,DC=local;2]",
+  "instanceType": 4,
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "Raw Access Required": 65600,
+          "Raw Flags": 0,
+          "Raw Type": 1,
+          "SID": "S-1-1-0",
+          "Size": 20,
+          "Type": "Access Denied"
+        },
+        {
+          "GUID": "{1a94b25b-0820-47ba-9dcb-80aefadfb370}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{fed6fd62-fbdf-41d9-b25f-1adb3e77ab77}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 10,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-548",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-548",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-548",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967aa8-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-550",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-548",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-9",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-526",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-527",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-3-0",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ea1b7b93-5e48-46d5-bc6c-4df4fda78a35}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3f78c3e5-f79a-46bd-a0b8-9d18116ddc79}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 19,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 4,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-554",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983485,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 38,
+      "Revision": 4,
+      "Size": 1800
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-513",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+    "Raw Type": 35844,
+    "Revision": 1
+  },
+  "name": "Workstations",
+  "objectCategory": "CN=Organizational-Unit,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "organizationalUnit"
+  ],
+  "objectGUID": "{880e77a8-fb8d-4621-a433-9a34a3b57b75}",
+  "ou": "Workstations",
+  "uSNChanged": 21931,
+  "uSNCreated": 13365,
+  "whenChanged": "2022-03-25T17:41:22+00:00",
+  "whenCreated": "2022-01-12T01:25:05+00:00"
+},
+{
+  "accountExpires": "9999-12-31T23:59:59.999999+00:00",
+  "badPasswordTime": "1601-01-01T00:00:00+00:00",
+  "badPwdCount": 0,
+  "cn": "WIN10",
+  "codePage": 0,
+  "countryCode": 0,
+  "dNSHostName": "win10.windomain.local",
+  "dSCorePropagationData": [
+    "2022-03-25T17:40:20+00:00",
+    "1601-01-01T00:00:01+00:00"
+  ],
+  "distinguishedName": "CN=WIN10,OU=Workstations,DC=windomain,DC=local",
+  "dn": "CN=WIN10,OU=Workstations,DC=windomain,DC=local",
+  "instanceType": 4,
+  "isCriticalSystemObject": false,
+  "lastLogoff": "1601-01-01T00:00:00+00:00",
+  "lastLogon": "2022-04-01T19:27:01.628477+00:00",
+  "lastLogonTimestamp": "2022-04-01T13:45:07.436571+00:00",
+  "localPolicyFlags": 0,
+  "logonCount": 222,
+  "ms-Mcs-AdmPwd": "testpassword",
+  "ms-Mcs-AdmPwdExpirationTime": "2022-04-24T23:07:26.991474+00:00",
+  "msDS-SupportedEncryptionTypes": "RC4-HMAC | AES128-CTS-HMAC-SHA1-96 | AES256-CTS-HMAC-SHA1-96",
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+          "Size": 72,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967950-0de6-11d0-a285-00aa003049e2}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+          "Size": 72,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967953-0de6-11d0-a285-00aa003049e2}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+          "Size": 72,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3e0abfd0-126a-11d0-a060-00aa006c33ed}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+          "Size": 72,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{72e39547-7b18-11d1-adef-00c04fd8d5cd}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{f3a64788-5306-11d1-a9c5-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967a7f-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-517",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967aa8-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-550",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{46a9b11d-60ae-405a-b7e8-ff8a58d456d2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-560",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-1-0",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{72e39547-7b18-11d1-adef-00c04fd8d5cd}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{f3a64788-5306-11d1-a9c5-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{77b5b886-944a-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 197076,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-548",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 3,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-10",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "GUID": "{1a94b25b-0820-47ba-9dcb-80aefadfb370}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{fed6fd62-fbdf-41d9-b25f-1adb3e77ab77}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-526",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-527",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 16,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-3-0",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ea1b7b93-5e48-46d5-bc6c-4df4fda78a35}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3f78c3e5-f79a-46bd-a0b8-9d18116ddc79}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 19,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 4,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-554",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983485,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 49,
+      "Revision": 4,
+      "Size": 2436
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-513",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-1000",
+    "Raw Type": 35844,
+    "Revision": 1
+  },
+  "name": "WIN10",
+  "objectCategory": "CN=Computer,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "person",
+    "organizationalPerson",
+    "user",
+    "computer"
+  ],
+  "objectGUID": "{f981e173-4db8-48f9-9c2d-3d4987698505}",
+  "objectSid": "S-1-5-21-3674311734-1768984491-1162443153-1104",
+  "operatingSystem": "Windows 10 Enterprise Evaluation",
+  "operatingSystemVersion": "10.0 (18363)",
+  "primaryGroupID": 515,
+  "pwdLastSet": "2022-02-09T02:13:31.476532+00:00",
+  "sAMAccountName": "WIN10$",
+  "sAMAccountType": "SAM_MACHINE_ACCOUNT",
+  "servicePrincipalName": [
+    "WSMAN/win10",
+    "WSMAN/win10.windomain.local",
+    "TERMSRV/WIN10",
+    "TERMSRV/win10.windomain.local",
+    "RestrictedKrbHost/WIN10",
+    "HOST/WIN10",
+    "RestrictedKrbHost/win10.windomain.local",
+    "HOST/win10.windomain.local"
+  ],
+  "uSNChanged": 24046,
+  "uSNCreated": 14202,
+  "userAccountControl": "WORKSTATION_TRUST_ACCOUNT",
+  "whenChanged": "2022-04-01T13:45:07+00:00",
+  "whenCreated": "2022-01-12T01:35:43+00:00"
+},
+{
+  "accountExpires": "9999-12-31T23:59:59.999999+00:00",
+  "badPasswordTime": "1601-01-01T00:00:00+00:00",
+  "badPwdCount": 0,
+  "cn": "lowly lowly",
+  "codePage": 0,
+  "countryCode": 0,
+  "dSCorePropagationData": [
+    "1601-01-01T00:00:00+00:00"
+  ],
+  "displayName": "lowly lowly",
+  "distinguishedName": "CN=lowly lowly,CN=Users,DC=windomain,DC=local",
+  "dn": "CN=lowly lowly,CN=Users,DC=windomain,DC=local",
+  "givenName": "lowly",
+  "instanceType": 4,
+  "lastLogoff": "1601-01-01T00:00:00+00:00",
+  "lastLogon": "2022-03-25T16:55:58.534512+00:00",
+  "lastLogonTimestamp": "2022-03-24T00:44:54.041603+00:00",
+  "logonCount": 8,
+  "nTSecurityDescriptor": {
+    "DACL": {
+      "ACEs": [
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-553",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-553",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-553",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-553",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bf967a7f-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-517",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{46a9b11d-60ae-405a-b7e8-ff8a58d456d2}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-560",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{6db69a1c-9422-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-561",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5805bc62-bdc9-4428-a5e2-856a0f4c185e}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-561",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-1-0",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a53-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a54-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ab721a56-1e2f-11d0-9819-00aa0040529b}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 256,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{e48d0154-bcf8-11d1-8702-00c04fb96050}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{77b5b886-944a-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{e45795b3-9455-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-11",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{77b5b886-944a-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{e45795b2-9455-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{e45795b3-9455-11d1-aebd-0000f80367c1}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 0,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-548",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131072,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-11",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 131220,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-10",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 0,
+          "Raw Type": 0,
+          "SID": "S-1-5-18",
+          "Size": 20,
+          "Type": "Access Allowed"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{4c164200-20c0-11d0-a768-00aa006e0529}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5f202010-79a5-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{bc0ac240-79a9-11d0-9020-00c04fc2d4cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{59ba2f42-79a2-11d0-9020-00c04fc2d3cf}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{037088f8-0ae1-11d2-b422-00a0c968f939}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 60,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-526",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{5b47d60f-6090-40b2-9f37-2a4de88f3063}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-527",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-3-0",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{9b026da6-0d3c-465c-8bee-5199d7165cba}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 8,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{b7c69e6d-2cc7-11d2-854e-00a0c983f608}",
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 16,
+          "Raw Flags": 18,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-9",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{ea1b7b93-5e48-46d5-bc6c-4df4fda78a35}",
+          "Inherited GUID": "{bf967a86-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 32,
+          "Raw Flags": 26,
+          "Raw Object Flags": 3,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 56,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{4828cc14-1437-45bc-9b07-ad6f015e5f28}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967a9c-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 26,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Inherited GUID": "{bf967aba-0de6-11d0-a285-00aa003049e2}",
+          "Object Flags": {
+            "Inherited Object Type Present": true,
+            "Object Type Present": false
+          },
+          "Raw Access Required": 131220,
+          "Raw Flags": 18,
+          "Raw Object Flags": 2,
+          "Raw Type": 5,
+          "SID": "S-1-5-32-554",
+          "Size": 44,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{3f78c3e5-f79a-46bd-a0b8-9d18116ddc79}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 48,
+          "Raw Flags": 19,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "GUID": "{91e647de-d96f-4b70-9557-d63ff4f3ccd8}",
+          "Object Flags": {
+            "Inherited Object Type Present": false,
+            "Object Type Present": true
+          },
+          "Raw Access Required": 304,
+          "Raw Flags": 18,
+          "Raw Object Flags": 1,
+          "Raw Type": 5,
+          "SID": "S-1-5-10",
+          "Size": 40,
+          "Type": "Access Allowed Object"
+        },
+        {
+          "Raw Access Required": 983551,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-21-3674311734-1768984491-1162443153-519",
+          "Size": 36,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 4,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-554",
+          "Size": 24,
+          "Type": "Access Allowed"
+        },
+        {
+          "Raw Access Required": 983485,
+          "Raw Flags": 18,
+          "Raw Type": 0,
+          "SID": "S-1-5-32-544",
+          "Size": 24,
+          "Type": "Access Allowed"
+        }
+      ],
+      "Num ACEs": 50,
+      "Revision": 4,
+      "Size": 2324
+    },
+    "Group SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Owner SID": "S-1-5-21-3674311734-1768984491-1162443153-512",
+    "Raw Type": 35844,
+    "Revision": 1
+  },
+  "name": "lowly lowly",
+  "objectCategory": "CN=Person,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "objectClass": [
+    "top",
+    "person",
+    "organizationalPerson",
+    "user"
+  ],
+  "objectGUID": "{7de54e71-0cbd-42f1-8cef-0d338f3b8fd7}",
+  "objectSid": "S-1-5-21-3674311734-1768984491-1162443153-1106",
+  "primaryGroupID": 513,
+  "pwdLastSet": "2022-02-04T03:38:44.159737+00:00",
+  "sAMAccountName": "lowly",
+  "sAMAccountType": "SAM_NORMAL_USER_ACCOUNT",
+  "sn": "lowly",
+  "uSNChanged": 21227,
+  "uSNCreated": 18328,
+  "userAccountControl": "NORMAL_ACCOUNT | DONT_EXPIRE_PASSWORD",
+  "userPrincipalName": "lowly@windomain.local",
+  "whenChanged": "2022-03-24T00:44:54+00:00",
+  "whenCreated": "2022-02-04T03:38:44+00:00"
+}]

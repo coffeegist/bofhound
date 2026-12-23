@@ -557,9 +557,9 @@ class ADDS():
             progress_interval = max(1000, acl_count // 100)
 
             with console.status(" [bold] Parsing ACLs (multiprocessing)...", spinner="aesthetic") as status:
-                # Use spawn start method on Windows for safety
                 import multiprocessing
-                mp_context = multiprocessing.get_context('spawn')
+                import sys
+                mp_context = multiprocessing.get_context('spawn') if sys.platform == 'win32' else None
 
                 with ProcessPoolExecutor(
                     max_workers=num_workers,

@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 ### Added
+- Parse [ldeep](https://github.com/franc-pentest/ldeep) JSON output with `--parser ldeep`, including the configuration and schema dumps of `ldeep ldap ... all` and security descriptors collected with `--security_desc`.
 - Parse GMSA ACL
 - Display the installed package version with `--version` / `-V` and in the startup banner.
 ### Changed

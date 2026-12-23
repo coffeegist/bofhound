@@ -1,0 +1,60 @@
+[{
+  "distinguishedName": "CN=ms-DS-Key-Credential-Link,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=ms-DS-Key-Credential-Link,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "ms-DS-Key-Credential-Link",
+  "schemaIDGUID": "D9ZHW5BgskCfNypN6I8wYw=="
+},
+{
+  "distinguishedName": "CN=ms-Mcs-AdmPwd,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=ms-Mcs-AdmPwd,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "ms-Mcs-AdmPwd",
+  "schemaIDGUID": "W7KUGiAIukedy4Cu+t+zcA=="
+},
+{
+  "distinguishedName": "CN=Computer,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=Computer,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "Computer",
+  "schemaIDGUID": "hnqWv+YN0BGihQCqADBJ4g=="
+},
+{
+  "distinguishedName": "CN=Service-Principal-Name,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=Service-Principal-Name,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "Service-Principal-Name",
+  "schemaIDGUID": "iEem8wZT0RGpxQAA+ANnwQ=="
+},
+{
+  "distinguishedName": "CN=Group,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=Group,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "Group",
+  "schemaIDGUID": "nHqWv+YN0BGihQCqADBJ4g=="
+},
+{
+  "distinguishedName": "CN=Organizational-Unit,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=Organizational-Unit,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "Organizational-Unit",
+  "schemaIDGUID": "pXqWv+YN0BGihQCqADBJ4g=="
+},
+{
+  "distinguishedName": "CN=User,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=User,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "User",
+  "schemaIDGUID": "unqWv+YN0BGihQCqADBJ4g=="
+},
+{
+  "distinguishedName": "CN=GP-Link,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=GP-Link,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "GP-Link",
+  "schemaIDGUID": "vjsO8/Cf0RG2AwAA+ANnwQ=="
+},
+{
+  "distinguishedName": "CN=Member,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=Member,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "Member",
+  "schemaIDGUID": "wHmWv+YN0BGihQCqADBJ4g=="
+},
+{
+  "distinguishedName": "CN=ms-DS-Allowed-To-Act-On-Behalf-Of-Other-Identity,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "dn": "CN=ms-DS-Allowed-To-Act-On-Behalf-Of-Other-Identity,CN=Schema,CN=Configuration,DC=windomain,DC=local",
+  "name": "ms-DS-Allowed-To-Act-On-Behalf-Of-Other-Identity",
+  "schemaIDGUID": "5cN4P5r3vUaguJ0YEW3ceQ=="
+}]

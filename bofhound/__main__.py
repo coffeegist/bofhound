@@ -17,6 +17,8 @@ from bofhound.cache import ObjectCache
 
 # extensions the ldapsearch client's output tends to be saved under
 LDIF_PATTERNS = ("*.ldif", "*.ldif.txt", "*.txt", "*.log")
+# 'ldeep ldap ... all <prefix>' writes the conf and schema JSON dumps to .lst files
+LDEEP_PATTERNS = ("*.json", "*.lst")
 
 
 def get_version() -> str:
@@ -63,7 +65,7 @@ def main(
         ParserType.LdapsearchBof.value, "--parser", case_sensitive=False,
         help=("Parser to use for log files. ldapsearch parser (default) supports ldapsearch BOF "
               "logs from Cobalt Strike and pyldapsearch logs. ldif parser supports raw LDIF "
-              "written by the ldapsearch client")
+              "written by the ldapsearch client. ldeep parser supports ldeep JSON output")
     ),
     debug: bool = typer.Option(False, "--debug", help="Enable debug output"),
     zip_files: bool = typer.Option(
@@ -256,6 +258,10 @@ def main(
             case ParserType.LDIF:
                 logger.debug("Using LDIF parser")
                 data_source = FileDataSource(str(input_files), LDIF_PATTERNS)
+
+            case ParserType.LDEEP:
+                logger.debug("Using ldeep parser")
+                data_source = FileDataSource(str(input_files), LDEEP_PATTERNS)
 
             case ParserType.HAVOC:
                 logger.debug("Using Havoc parser")

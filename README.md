@@ -15,7 +15,7 @@
 ![PyPi](https://img.shields.io/pypi/v/bofhound?style=for-the-badge)
 </h1>
 
-BOFHound turns collected Active Directory data into BloodHound CE JSON. It supports LDAP results from Cobalt Strike, Brute Ratel, Havoc, OutflankC2, and Mythic, as well as [pyldapsearch](https://github.com/fortalice/pyldapsearch) logs and raw LDIF from OpenLDAP's `ldapsearch` client. It can also parse AD CS objects, sessions, and local group membership data, and optionally upload the resulting files to BloodHound CE.
+BOFHound turns collected Active Directory data into BloodHound CE JSON. It supports LDAP results from Cobalt Strike, Brute Ratel, Havoc, OutflankC2, and Mythic, as well as [pyldapsearch](https://github.com/fortalice/pyldapsearch) logs, raw LDIF from OpenLDAP's `ldapsearch` client, and [ldeep](https://github.com/franc-pentest/ldeep) JSON output. It can also parse AD CS objects, sessions, and local group membership data, and optionally upload the resulting files to BloodHound CE.
 
 You control which LDAP queries to run and when to run them. BOFHound processes the results afterward, letting you account for expensive queries, honeypot accounts, and other detection mechanisms during collection.
 
@@ -68,6 +68,7 @@ Select a parser with `--parser`. Parser names are case-insensitive; the default 
 | --- | --- | --- |
 | `ldapsearch` | [TrustedSec ldapsearch BOF](https://github.com/trustedsec/CS-Situational-Awareness-BOF) output from Cobalt Strike, or pyldapsearch logs | `beacon*.log`; falls back to `*.log` if no beacon logs are found |
 | `ldif` | Raw LDIF from the OpenLDAP ldapsearch client | `*.ldif`, `*.ldif.txt`, `*.txt`, `*.log` |
+| `ldeep` | [ldeep](https://github.com/franc-pentest/ldeep) JSON output | `*.json`, `*.lst` |
 | `BRC4` | Brute Ratel LDAP Sentinel logs | `b-*.log` |
 | `Havoc` | ldapsearch BOF output from Havoc | `Console_*.log` |
 | `OutflankC2` | OutflankC2 JSON logs | `*.json` |
@@ -126,6 +127,12 @@ Parse a raw LDIF file:
 
 ```sh
 bofhound --parser ldif -i ./directory.ldif -o ./output
+```
+
+Parse the files written by `ldeep --security_desc ldap ... all ./ldeep/corp`:
+
+```sh
+bofhound --parser ldeep -i ./ldeep -o ./output
 ```
 
 Parse LDAP Sentinel data from the default Brute Ratel log directory:
