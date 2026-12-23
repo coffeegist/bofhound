@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Changed
+- Update GitHub Actions to pinned releases with native Node.js 24 support.
 
 ## [0.5.2] - 2026-12-23
 ### Added
