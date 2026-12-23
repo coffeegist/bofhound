@@ -283,6 +283,78 @@ def test_ca_host_resolves_from_external_cache_without_exporting_context(tmp_path
     assert len(adds.computers) == int(current_host)
 
 
+def test_parse_gmsa_membership():
+    """ReadGMSAPassword edges are derived from msDS-GroupMSAMembership SD."""
+    # SD with two ACCESS_ALLOWED_ACEs granting access to two SIDs
+    gmsa_sd = 'AQAEgAAAAAAAAAAAAAAAABQAAAACAFAAAgAAAAAAJAD/AQ8AAQUAAAAAAAUVAAAAf4r70iufdkVaJ0DT0gQAAAAAJAD/AQ8AAQUAAAAAAAUVAAAAf4r70iufdkVaJ0DTLhYAAA=='
+    gmsa_user = {
+        'objectsid': 'S-1-5-21-3539700351-1165401899-3544196954-9999',
+        'samaccounttype': '805306368',
+        'samaccountname': 'gmsa_svc$',
+        'distinguishedname': 'CN=gmsa_svc,CN=Managed Service Accounts,DC=test,DC=lab',
+        'msds-groupmsamembership': gmsa_sd,
+    }
+    adds = ADDS()
+    adds.import_objects([gmsa_user])
+
+    user = adds.users[0]
+    assert user.RawGMSAMembership == gmsa_sd
+
+    adds.parse_gmsa_membership(user)
+
+    gmsa_aces = [a for a in user.Aces if a['RightName'] == 'ReadGMSAPassword']
+    assert len(gmsa_aces) == 2
+    sids = {a['PrincipalSID'] for a in gmsa_aces}
+    assert 'S-1-5-21-3539700351-1165401899-3544196954-1234' in sids
+    assert 'S-1-5-21-3539700351-1165401899-3544196954-5678' in sids
+    for ace in gmsa_aces:
+        assert ace['IsInherited'] is False
+
+
+def test_parse_gmsa_membership_skips_system_sids():
+    """GMSA parsing ignores Creator Owner, Local System, Self."""
+    import struct, base64
+
+    def _build_sd_with_sid(sid_sub_authorities):
+        sid_bytes = struct.pack('<BB', 1, len(sid_sub_authorities))
+        sid_bytes += struct.pack('>6B', 0, 0, 0, 0, 0, 5)
+        for sa in sid_sub_authorities:
+            sid_bytes += struct.pack('<I', sa)
+
+        ace_size = 4 + 4 + len(sid_bytes)
+        ace = struct.pack('<BBH', 0x00, 0x00, ace_size)
+        ace += struct.pack('<I', 0x000F01FF)
+        ace += sid_bytes
+
+        dacl_size = 8 + len(ace)
+        dacl = struct.pack('<BBHHH', 0x02, 0x00, dacl_size, 1, 0x0000)
+        dacl += ace
+
+        sd = struct.pack('<BBH', 1, 0, 0x8004)
+        sd += struct.pack('<IIII', 0, 0, 0, 20)
+        sd += dacl
+        return base64.b64encode(sd).decode()
+
+    # S-1-5-18 (Local System)
+    system_sd = _build_sd_with_sid([18])
+
+    gmsa_user = {
+        'objectsid': 'S-1-5-21-3539700351-1165401899-3544196954-9999',
+        'samaccounttype': '805306368',
+        'samaccountname': 'gmsa_svc$',
+        'distinguishedname': 'CN=gmsa_svc,CN=Managed Service Accounts,DC=test,DC=lab',
+        'msds-groupmsamembership': system_sd,
+    }
+    adds = ADDS()
+    adds.import_objects([gmsa_user])
+
+    user = adds.users[0]
+    adds.parse_gmsa_membership(user)
+
+    gmsa_aces = [a for a in user.Aces if a['RightName'] == 'ReadGMSAPassword']
+    assert len(gmsa_aces) == 0
+
+
 @pytest.mark.parametrize('size', [64, 128])
 @pytest.mark.parametrize('forward_members_present', [False, True], ids=['reverse-only', 'both-directions'])
 def test_group_membership_deduplication_has_linear_comparison_budget(size, forward_members_present):

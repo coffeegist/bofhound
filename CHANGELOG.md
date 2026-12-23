@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 ### Added
+- Parse GMSA ACL
 - Display the installed package version with `--version` / `-V` and in the startup banner.
 ### Changed
 - Refresh the README with current parsers, CLI options, cache behavior, and development instructions.
