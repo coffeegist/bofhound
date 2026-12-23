@@ -65,7 +65,7 @@ jobs:
       - name: Upload package check artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: bofhound-package-check
+          name: bofhound-package-check-${{ github.run_attempt }}
           path: |
             dist/
             package-sha256.txt
@@ -74,7 +74,7 @@ jobs:
       - name: Download package check artifact with bounded read retries
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python .github/scripts/release.py artifact --artifact-name bofhound-package-check --bundle "$RUNNER_TEMP/package-roundtrip"
+        run: python .github/scripts/release.py artifact --artifact-name "bofhound-package-check-$GITHUB_RUN_ATTEMPT" --bundle "$RUNNER_TEMP/package-roundtrip"
       - name: Verify downloaded package bytes and layout
         working-directory: ${{ runner.temp }}/package-roundtrip
         run: sha256sum --check package-sha256.txt
