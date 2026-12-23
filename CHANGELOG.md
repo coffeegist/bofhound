@@ -4,6 +4,7 @@
 ### Fixed
 - Retry saved GitHub artifact downloads when freshly uploaded files are not yet visible, without retaining partial downloads or rebuilding release packages.
 ### Changed
+- Add a Pepy total-downloads badge to the README banner.
 - Update GitHub Actions to pinned releases with native Node.js 24 support.
 
 ## [0.5.2] - 2026-12-23

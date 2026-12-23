@@ -13,6 +13,7 @@
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![PyPi](https://img.shields.io/pypi/v/bofhound?style=for-the-badge)
+[![PyPI Downloads](https://img.shields.io/pepy/dt/bofhound?style=for-the-badge&label=downloads&color=brightgreen)](https://pepy.tech/projects/bofhound)
 </h1>
 
 BOFHound turns collected Active Directory data into BloodHound CE JSON. It supports LDAP results from Cobalt Strike, Brute Ratel, Havoc, OutflankC2, and Mythic, as well as [pyldapsearch](https://github.com/fortalice/pyldapsearch) logs, raw LDIF from OpenLDAP's `ldapsearch` client, and [ldeep](https://github.com/franc-pentest/ldeep) JSON output. It can also parse AD CS objects, sessions, and local group membership data, and optionally upload the resulting files to BloodHound CE.
