@@ -229,8 +229,14 @@ def test_formatted_security_descriptor_is_dropped(caplog):
     formatted = {"Control": "DACL_PRESENT | SELF_RELATIVE", "Owner SID": "Domain Admins",
                  "Group SID": "Domain Admins", "Revision": 1,
                  "DACL": {"ACEs": [{"Type": "Access Allowed", "SID": "Everyone"}]}}
-    with caplog.at_level(logging.WARNING, logger="bofhound"):
-        [obj] = parse(ldeep_dump({"dn": "CN=x,DC=example,DC=local", "nTSecurityDescriptor": formatted}))
+    # the bofhound logger doesn't propagate to root, so attach caplog's handler directly
+    bofhound_logger = logging.getLogger("bofhound")
+    bofhound_logger.addHandler(caplog.handler)
+    try:
+        with caplog.at_level(logging.WARNING, logger="bofhound"):
+            [obj] = parse(ldeep_dump({"dn": "CN=x,DC=example,DC=local", "nTSecurityDescriptor": formatted}))
+    finally:
+        bofhound_logger.removeHandler(caplog.handler)
     assert 'ntsecuritydescriptor' not in obj
     assert "ldeep --security_desc ldap ... all" in caplog.text
 
