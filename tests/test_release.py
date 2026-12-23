@@ -379,6 +379,103 @@ def test_download_retrieves_testpypi_bytes_instead_of_using_local_build(bundle, 
         assert release.digest(Path(bundle.bundle) / 'downloaded-testpypi' / name) == checksum
 
 
+@pytest.fixture
+def artifact_request(tmp_path, monkeypatch):
+    monkeypatch.setenv('GITHUB_RUN_ID', '123')
+    monkeypatch.setenv('GITHUB_REPOSITORY', 'coffeegist/bofhound')
+    return SimpleNamespace(bundle=str(tmp_path / 'downloaded'), artifact_name='bofhound-package-check')
+
+
+def test_artifact_lookup_delay_retries_without_retaining_partial_files(artifact_request, monkeypatch, retry_delays):
+    attempts = []
+
+    def download(command, **kwargs):
+        assert command[:4] == ['gh', 'run', 'download', '123']
+        assert command[4:8] == ['--repo', 'coffeegist/bofhound', '--name', 'bofhound-package-check']
+        directory = Path(command[-1])
+        attempts.append(directory)
+        if len(attempts) < 3:
+            (directory / 'partial.whl').write_bytes(b'incomplete')
+            message = ('no artifact matches any of the names or patterns provided' if len(attempts) == 1
+                       else 'Not Found (HTTP 404)')
+            return SimpleNamespace(returncode=1, stderr=message, stdout='')
+        (directory / 'dist').mkdir()
+        (directory / 'dist/package.whl').write_bytes(b'complete')
+        return SimpleNamespace(returncode=0, stderr='', stdout='')
+
+    monkeypatch.setattr(release.subprocess, 'run', download)
+    release.download_artifact(artifact_request)
+    destination = Path(artifact_request.bundle)
+    assert (destination / 'dist/package.whl').read_bytes() == b'complete'
+    assert not (destination / 'partial.whl').exists()
+    assert all(not directory.exists() for directory in attempts)
+    assert retry_delays == [10, 10]
+
+
+def test_missing_artifact_wait_is_bounded(artifact_request, monkeypatch, retry_delays):
+    calls = []
+
+    def download(*args, **kwargs):
+        calls.append(1)
+        return SimpleNamespace(returncode=1, stderr='no artifacts found to download', stdout='')
+
+    monkeypatch.setattr(release.subprocess, 'run', download)
+    with pytest.raises(RuntimeError, match='after 3 attempts.*Re-run failed jobs'):
+        release.download_artifact(artifact_request)
+    assert len(calls) == 3
+    assert retry_delays == [10, 10]
+    assert not Path(artifact_request.bundle).exists()
+
+
+@pytest.mark.parametrize('message', ['Forbidden (HTTP 403)', 'Unauthorized (HTTP 401)', 'invalid argument'])
+def test_artifact_permission_and_command_errors_fail_immediately(artifact_request, monkeypatch, retry_delays, message):
+    calls = []
+
+    def download(*args, **kwargs):
+        calls.append(1)
+        return SimpleNamespace(returncode=1, stderr=message, stdout='')
+
+    monkeypatch.setattr(release.subprocess, 'run', download)
+    with pytest.raises(release.GitHubError):
+        release.download_artifact(artifact_request)
+    assert len(calls) == 1
+    assert retry_delays == []
+    assert not Path(artifact_request.bundle).exists()
+
+
+@pytest.mark.parametrize('failure', ['timeout', 'rate-limit', 'server-error', 'empty'])
+def test_artifact_transient_download_errors_retry(artifact_request, monkeypatch, retry_delays, failure):
+    calls = []
+
+    def download(command, **kwargs):
+        calls.append(1)
+        directory = Path(command[-1])
+        if len(calls) == 1:
+            if failure == 'timeout':
+                raise release.subprocess.TimeoutExpired(command, 30)
+            if failure == 'empty':
+                return SimpleNamespace(returncode=0, stderr='', stdout='')
+            return SimpleNamespace(returncode=1, stderr='HTTP 429' if failure == 'rate-limit' else 'HTTP 503', stdout='')
+        (directory / 'file').write_bytes(b'verified downstream')
+        return SimpleNamespace(returncode=0, stderr='', stdout='')
+
+    monkeypatch.setattr(release.subprocess, 'run', download)
+    release.download_artifact(artifact_request)
+    assert (Path(artifact_request.bundle) / 'file').exists()
+    assert len(calls) == 2
+    assert retry_delays == [10]
+
+
+def test_artifact_download_refuses_to_overwrite_existing_files(artifact_request, monkeypatch):
+    destination = Path(artifact_request.bundle)
+    destination.mkdir()
+    (destination / 'existing').write_bytes(b'preserve')
+    monkeypatch.setattr(release.subprocess, 'run', lambda *a, **k: pytest.fail('Must not download'))
+    with pytest.raises(ValueError, match='destination must be empty'):
+        release.download_artifact(artifact_request)
+    assert (destination / 'existing').read_bytes() == b'preserve'
+
+
 def test_corrupted_download_blocks_rehearsal_even_when_index_hash_matches(bundle, monkeypatch):
     bundle.index = 'testpypi'
     monkeypatch.setattr(release, 'pypi_files', lambda version, index='pypi':

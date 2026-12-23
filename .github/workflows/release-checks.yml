@@ -44,6 +44,9 @@ jobs:
     name: Build and install release packages without publishing
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -68,11 +71,10 @@ jobs:
             package-sha256.txt
           if-no-files-found: error
           retention-days: 1
-      - name: Download package check artifact
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: bofhound-package-check
-          path: ${{ runner.temp }}/package-roundtrip
+      - name: Download package check artifact with bounded read retries
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python .github/scripts/release.py artifact --artifact-name bofhound-package-check --bundle "$RUNNER_TEMP/package-roundtrip"
       - name: Verify downloaded package bytes and layout
         working-directory: ${{ runner.temp }}/package-roundtrip
         run: sha256sum --check package-sha256.txt

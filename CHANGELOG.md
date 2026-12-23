@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Fixed
+- Retry saved GitHub artifact downloads when freshly uploaded files are not yet visible, without retaining partial downloads or rebuilding release packages.
 ### Changed
 - Update GitHub Actions to pinned releases with native Node.js 24 support.
 

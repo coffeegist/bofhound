@@ -132,6 +132,41 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def download_artifact(args):
+    """Retry saved-artifact reads without uploading, rebuilding or keeping partial files."""
+    destination = Path(args.bundle)
+    if destination.exists() and (not destination.is_dir() or any(destination.iterdir())):
+        raise ValueError('Artifact download destination must be empty.')
+
+    def read():
+        with tempfile.TemporaryDirectory() as directory:
+            try:
+                result = subprocess.run(
+                    ['gh', 'run', 'download', os.environ['GITHUB_RUN_ID'],
+                     '--repo', os.environ['GITHUB_REPOSITORY'],
+                     '--name', args.artifact_name, '--dir', directory],
+                    text=True, capture_output=True, timeout=30,
+                )
+            except subprocess.TimeoutExpired as error:
+                raise TimeoutError('Artifact download timed out.') from error
+            if result.returncode:
+                message = result.stderr.strip() or result.stdout.strip()
+                error = GitHubError(message)
+                if error.status in (401, 403):
+                    raise error
+                if error.status == 404 or re.search(
+                        r'no artifacts? (found|matches)|artifact[^\n]*not found', message, re.I):
+                    raise NotVisibleYet(message)
+                if re.search(r'timed? out|connection reset|TLS handshake timeout', message, re.I):
+                    raise TimeoutError(message)
+                raise error
+            if not any(Path(directory).iterdir()):
+                raise NotVisibleYet('Artifact download returned no files.')
+            shutil.copytree(directory, destination, dirs_exist_ok=True)
+
+    wait_for_visibility(f'GitHub artifact {args.artifact_name}', read)
+
+
 def manifest(args):
     identity(args.version, args.commit)
     bundle = Path(args.bundle)
@@ -287,15 +322,17 @@ def finish(args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['plan', 'manifest', 'verify', 'stage', 'pypi', 'download', 'finish'])
+    parser.add_argument('command', choices=['plan', 'manifest', 'verify', 'stage', 'pypi', 'download', 'finish', 'artifact'])
     parser.add_argument('--version', default=os.environ.get('RELEASE_VERSION'))
     parser.add_argument('--commit', default=os.environ.get('RELEASE_COMMIT'))
     parser.add_argument('--bundle', default='bundle')
+    parser.add_argument('--artifact-name', default=ARTIFACT)
     parser.add_argument('--complete', action='store_true')
     parser.add_argument('--index', choices=['pypi', 'testpypi'], default='pypi')
     args = parser.parse_args()
     {'plan': plan, 'manifest': manifest, 'verify': verify, 'stage': stage,
-     'pypi': check_pypi, 'download': download, 'finish': finish}[args.command](args)
+     'pypi': check_pypi, 'download': download, 'finish': finish,
+     'artifact': download_artifact}[args.command](args)
 
 
 if __name__ == '__main__':
