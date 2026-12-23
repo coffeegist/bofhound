@@ -65,6 +65,7 @@ FILETIME_ATTRS = frozenset([
 ])
 FILETIME_EPOCH = datetime(1601, 1, 1, tzinfo=timezone.utc)
 FILETIME_MAX = 9223372036854775807
+GENERALIZED_TIME_ATTRS = frozenset(['whencreated', 'whenchanged', 'dscorepropagationdata'])
 
 ISO_DATETIME = re.compile(r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?([+-]\d{2}:\d{2}|Z)?$')
 
@@ -225,7 +226,7 @@ class LdeepParser(ToolParser):
             logger.debug("Failed to convert ldeep %s value: %s", key, value)
             return None
 
-        if ISO_DATETIME.match(value):
+        if key in FILETIME_ATTRS | GENERALIZED_TIME_ATTRS and ISO_DATETIME.match(value):
             try:
                 timestamp = datetime.fromisoformat(value.replace('Z', '+00:00'))
             except ValueError:

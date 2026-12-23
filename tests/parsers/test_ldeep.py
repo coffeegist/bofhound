@@ -212,6 +212,19 @@ def test_trust_reaches_export():
     assert adds.trusts[0].TrustProperties['TrustDirection'] == 'Bidirectional'
 
 
+def test_timestamp_like_text_is_preserved():
+    timestamp = '2022-02-04T03:38:44+00:00'
+    [obj] = parse(ldeep_dump({
+        'dn': 'CN=x,DC=example,DC=local',
+        'description': timestamp,
+        'name': timestamp,
+        'whenChanged': timestamp,
+    }))
+    assert obj['description'] == timestamp
+    assert obj['name'] == timestamp
+    assert obj['whenchanged'] == '20220204033844.0Z'
+
+
 def test_dns_records_resolve():
     [obj] = parse(ldeep_dump({
         "dn": "DC=web,DC=example.local,CN=MicrosoftDNS,DC=DomainDnsZones,DC=example,DC=local",

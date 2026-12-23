@@ -558,8 +558,7 @@ class ADDS():
 
             with console.status(" [bold] Parsing ACLs (multiprocessing)...", spinner="aesthetic") as status:
                 import multiprocessing
-                import sys
-                mp_context = multiprocessing.get_context('spawn') if sys.platform == 'win32' else None
+                mp_context = multiprocessing.get_context('spawn')
 
                 with ProcessPoolExecutor(
                     max_workers=num_workers,
@@ -1350,28 +1349,37 @@ class ADDS():
             return 0
 
         try:
-            value = base64.b64decode(entry.RawGMSAMembership)
+            value = base64.b64decode(entry.RawGMSAMembership, validate=True)
+            if not value:
+                return 0
+            sd = SecurityDescriptor(BytesIO(value))
         except Exception as e:
             logger.warning(
-                "Error base64 decoding msDS-GroupMSAMembership on %s: %s",
+                "Error parsing msDS-GroupMSAMembership on %s: %s",
                 entry.Properties.get('name', 'UNKNOWN'), e
             )
             return 0
 
-        if not value:
+        if not sd.dacl:
             return 0
 
-        sd = SecurityDescriptor(BytesIO(value))
         count = 0
         ignoresids = ["S-1-3-0", "S-1-5-18", "S-1-5-10"]
 
         for ace_object in sd.dacl.aces:
             if ace_object.ace.AceType not in (0x00, 0x05):
                 continue
+            if ace_object.has_flag(ACE.INHERIT_ONLY_ACE):
+                continue
+            if not ace_object.acedata.mask.has_priv(ACCESS_MASK.ADS_RIGHT_DS_READ_PROP):
+                continue
             sid = str(ace_object.acedata.sid)
             if sid in ignoresids:
                 continue
-            entry.Aces.append(self.build_relation(entry, sid, 'ReadGMSAPassword', inherited=False))
+            entry.Aces.append(self.build_relation(
+                entry, sid, 'ReadGMSAPassword',
+                inherited=ace_object.has_flag(ACE.INHERITED_ACE)
+            ))
             count += 1
 
         return count

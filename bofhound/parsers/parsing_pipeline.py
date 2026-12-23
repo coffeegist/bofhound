@@ -1,6 +1,5 @@
 """Parsing pipeline to coordinate multiple tool parsers for C2 framework logs."""
 import os
-import sys
 import multiprocessing
 from typing import List, Dict, Any
 from .types import ObjectType, ToolParser
@@ -145,7 +144,7 @@ class ParsingPipeline:
         combined_records = [[] for _ in self.tool_parsers]
         final_parsers = None
         incomplete = False
-        mp_context = multiprocessing.get_context('spawn') if sys.platform == 'win32' else None
+        mp_context = multiprocessing.get_context('spawn')
         with ProcessPoolExecutor(max_workers=num_workers, mp_context=mp_context) as executor:
             from functools import partial
             from bofhound.parallel import ordered_parallel_map
